@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Portfolio<span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <!-- <li><a href="#projects" class="nav-link">Projects</a></li> -->
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-text">
+                <p class="hero-greeting">👋 Hello, I'm</p>
+                <h1 class="hero-name">Praveen Kumar Chaudhary</h1>
+                <h2 class="hero-title">
+                    <span class="typed-text" id="typed"></span><span class="cursor">|</span>
+                </h2>
+                <p class="hero-bio">
+                    A passionate Full Stack Developer crafting specializing in building high-performance web applications with clean code and creative design.
+            
+                </p>
+            
+                <div class="hero-socials">
+                    <a href="https://github.com" target="_blank" class="social-icon" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-ring"></div>
+                <div class="hero-image-ring ring-2"></div>
+                <img src="WhatsApp Image 2026-03-18 at 10.47.53 AM.jpeg" alt="Praveen Kumar Chaudhary"
+                    class="hero-img" />
+                <div class="hero-badge badge-1"><i class="fas fa-code"></i> Developer</div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down" aria-label="Scroll down">
+            <div class="scroll-dot"></div>
+        </a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Get To Know Me</p>
+                <h2 class="section-title">About <span>Me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-col">
+                    <div class="about-img-wrapper">
+                        <img src="WhatsApp Image 2026-03-18 at 10.47.53 AM.jpeg" alt="About Praveen"
+                            class="about-img" />
+
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3 class="about-subtitle">Full Stack Developer & Graphic Designer</h3>
+                    <p class="about-text">
+                        Hi!👋 I'm Praveen Kumar Chaudhary
+                        I’m a passionate and dedicated web Developer and Graphic Designer with a strong foundation in
+                        C++, Python, and JavaScript. I
+                        enjoy building modern, scalable, and user-friendly web applications using technologies like
+                        React, Node.js, and MongoDB.
+
+                    </p>
+                    <p class="about-text">
+                        I love solving real-world problems through code and continuously improving my skills by learning
+                        new technologies and working on exciting projects. My goal is to create impactful digital
+                        experiences and grow as a professional developer.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="info-item"><span class="info-label">Name:</span><span>Praveen Kumar Chaudhary</span>
+                        </div>
+                        <div class="info-item"><span
+                                class="info-label">Email:</span><span>praveen707040@gmail.com</span></div>
+                        <div class="info-item"><span class="info-label">Location:</span><span>Chandigarh, India</span></div>
+                        <div class="info-item"><span class="info-label">Birthday</span><span>March 06,2007</span></div>
+                    </div>
+                    <div class="about-buttons">
+                        <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">What I Know</p>
+                <h2 class="section-title">My <span>Skills</span></h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon" style="background: linear-gradient(135deg,#f7971e,#ffd200)">
+                        <i class="fab fa-js-square"></i>
+                    </div>
+                    <h4>JavaScript</h4>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="92%"></div>
+                    </div>
+                    <span class="skill-percent">92%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon" style="background: linear-gradient(135deg,#61dafb,#21a1f1)">
+                        <i class="fab fa-react"></i>
+                    </div>
+                    <h4>React</h4>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="88%"></div>
+                    </div>
+                    <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon" style="background: linear-gradient(135deg,#68d391,#38a169)">
+                        <i class="fab fa-node-js"></i>
+                    </div>
+                    <h4>Node.js</h4>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="85%"></div>
+                    </div>
+                    <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon" style="background: linear-gradient(135deg,#667eea,#764ba2)">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h4>Python</h4>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="78%"></div>
+                    </div>
+                    <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon" style="background: linear-gradient(135deg,#f093fb,#f5576c)">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h4>CSS / Tailwind</h4>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="90%"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon" style="background: linear-gradient(135deg,#4facfe,#00f2fe)">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h4>MongoDB</h4>
+                    <div class="skill-bar">
+                        <div class="skill-fill" data-width="80%"></div>
+                    </div>
+                    <span class="skill-percent">80%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FIND ME ON SECTION -->
+    <section class="findme" id="findme">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Stay Connected</p>
+                <h2 class="section-title">Find Me <span>On</span></h2>
+            </div>
+            <div class="findme-grid">
+                <a href="https://github.com/praveenkumarchaudhary" target="_blank" class="findme-card github">
+                    <div class="findme-icon"><i class="fab fa-github"></i></div>
+                    <h3>GitHub</h3>
+                    <p>Check out my open source projects and contributions</p>
+                    <span class="findme-handle">@praveen-dev</span>
+                    <div class="findme-arrow"><i class="fas fa-arrow-right"></i></div>
+                </a>
+                <a href="https://www.linkedin.com/in/praveen-kumar-chaudhary-6b7217324" target="_blank"
+                    class="findme-card linkedin">
+                    <div class="findme-icon"><i class="fab fa-linkedin-in"></i></div>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me professionally and see my work history</p>
+                    <span class="findme-handle">Praveen Kumar Chaudhary</span>
+                    <div class="findme-arrow"><i class="fas fa-arrow-right"></i></div>
+                </a>
+                <a href="https://www.instagram.com/praveen.chaudhary.45?igsh=MXUyZnB4dTdocnhoNQ==" target="_blank"
+                    class="findme-card instagram">
+                    <div class="findme-icon"><i class="fab fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <p>Follow my creative journey and behind the scenes content</p>
+                    <span class="findme-handle">@praveen.codes</span>
+                    <div class="findme-arrow"><i class="fas fa-arrow-right"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-tag">Get In Touch</p>
+                <h2 class="section-title">Contact <span>Me</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>I'm currently available for full-stack development and graphic design projects. If you have a project that
+                        needs some creative work, feel free to contact me!</p>
+                    <div class="contact-items">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <span class="contact-label">Email</span>
+                                <span>praveen707040@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <span class="contact-label">Phone</span>
+                                <span>+91-7070404724</span>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://github.com" target="_blank" class="social-icon" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" class="social-icon" aria-label="LinkedIn"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com" target="_blank" class="social-icon" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="Project Inquiry" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Send Message <i class="fas fa-paper-plane"></i>
+                    </button>
+                    <div class="form-success" id="form-success">
+                        <i class="fas fa-check-circle"></i> Message sent successfully!
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-logo">Portfolio<span>.</span></p>
+                <p class="footer-text">Designed & Built by Praveen Kumar Chaudhary</p>
+                <div class="footer-socials">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i
+                            class="fab fa-linkedin-in"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <p class="footer-copy">© 2026 Praveen Kumar Chaudhary. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
